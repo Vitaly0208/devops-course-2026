@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/vitaly0208/devops-ci-app"
+app_tag: "e9dea8f3e9c1d3abd73cab383d803b430310ad4b"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
